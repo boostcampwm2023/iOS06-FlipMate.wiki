@@ -1,1 +1,1 @@
-https://yeim.notion.site/25ef84c520664dc8ac6ccc7d9b0c9fc5?pvs=4
+[그라운드 룰](https://yeim.notion.site/25ef84c520664dc8ac6ccc7d9b0c9fc5?pvs=4)
