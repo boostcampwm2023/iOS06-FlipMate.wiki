@@ -3,6 +3,7 @@
 <h2>Rules</h2>
 
 - [그라운드 룰](https://yeim.notion.site/25ef84c520664dc8ac6ccc7d9b0c9fc5?pvs=4)
+- [git & github 컨벤션](https://yeim.notion.site/git-github-17b69efbf5a84e9b9d3c8d27fd4ca747?pvs=4)
 - [BE 룰](https://yeim.notion.site/BE-d93bcddc640f41b59222b51591b735ab?pvs=4)
 - [iOS 룰](https://yeim.notion.site/iOS-ce2ac2ddf43a4dffafe75be021ab6f76?pvs=4)
 
