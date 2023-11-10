@@ -10,3 +10,4 @@
 
 - [스프린트 일지](https://yeim.notion.site/de894599d0764e719db9d71be68a5e4c?pvs=4)
 - [회의록](https://yeim.notion.site/c3cb6557565745d2a51585fe642406ff?pvs=4)
+- [회고](https://yeim.notion.site/228dc9b7ae9040fc94a6dd879ccf4fcc?pvs=4)
