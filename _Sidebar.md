@@ -9,6 +9,7 @@
 
 <h2>Documents</h2>
 
+- [디자인 페이지](https://www.figma.com/file/YU15P8drQNPK3j7A5oogzh/FlipMate?type=design&node-id=236-253&mode=design&t=vvx5ynd7FquPhoqs-0)
 - [스프린트 일지](https://yeim.notion.site/de894599d0764e719db9d71be68a5e4c?pvs=4)
 - [회의록](https://yeim.notion.site/c3cb6557565745d2a51585fe642406ff?pvs=4)
 - [회고](https://yeim.notion.site/228dc9b7ae9040fc94a6dd879ccf4fcc?pvs=4)
