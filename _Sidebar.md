@@ -13,3 +13,8 @@
 - [스프린트 일지](https://yeim.notion.site/de894599d0764e719db9d71be68a5e4c?pvs=4)
 - [회의록](https://yeim.notion.site/c3cb6557565745d2a51585fe642406ff?pvs=4)
 - [회고](https://yeim.notion.site/228dc9b7ae9040fc94a6dd879ccf4fcc?pvs=4)
+
+<h2>DevLogs</h2>
+
+- [프로젝트 개발일지](https://yeim.notion.site/d8274f08a875465fa23af289d9675271?pvs=4)
+- [학습공유](https://yeim.notion.site/63061b54e3694fd5945110a275f5c7d5?v=a7fbcc109bdd47a1878abbea80188213&pvs=4)
